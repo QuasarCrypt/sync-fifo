@@ -45,3 +45,7 @@ These are RTL simulation results. No FPGA mapping, timing analysis, or hardware 
 For a larger FIFO, try a registered read path and check whether the storage maps to block RAM on the selected FPGA. Add formal checks for occupancy bounds and for data stability while a transfer is stalled. If a zero-latency empty path is needed, add bypass as a separate feature with its own tests.
 
 See [the block-by-block walkthrough](docs/walkthrough.md).
+
+## License
+
+The original RTL, testbench, and documentation in this repository are licensed under the [Apache License 2.0](LICENSE).
